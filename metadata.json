@@ -1,0 +1,6 @@
+{
+  "name": "STRIKELINE",
+  "description": "High-speed competitive 3D arena first-person shooter with sprinting, sliding, multi-level arenas, balanced weapons, power-ups, and tactical AI bots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
